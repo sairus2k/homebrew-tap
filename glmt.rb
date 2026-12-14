@@ -5,21 +5,21 @@
 class Glmt < Formula
   desc "GitLab merge request tool"
   homepage "https://github.com/sairus2k/glmt"
-  version "0.1.17"
+  version "0.1.18"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sairus2k/glmt/releases/download/v0.1.17/glmt_0.1.17_darwin_amd64.tar.gz"
-      sha256 "d3d2428e61e5f20daf502f892ae795f6fa469a25482e770d44c00f84358d9bd2"
+      url "https://github.com/sairus2k/glmt/releases/download/v0.1.18/glmt_0.1.18_darwin_amd64.tar.gz"
+      sha256 "df1b26428176e1d7fa4edf120d1036651b596a3bad8d33528e5bc7a62ae57945"
 
       define_method(:install) do
         bin.install "glmt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sairus2k/glmt/releases/download/v0.1.17/glmt_0.1.17_darwin_arm64.tar.gz"
-      sha256 "95c1266aaa8563605d98c15c511ecde5b0b756523411170b90b5057b9d9d80c9"
+      url "https://github.com/sairus2k/glmt/releases/download/v0.1.18/glmt_0.1.18_darwin_arm64.tar.gz"
+      sha256 "f1659b352b92c5845a60f309a988bf81b0c41d88c6ec6b4e7330fa5a80c3afc6"
 
       define_method(:install) do
         bin.install "glmt"
@@ -29,15 +29,15 @@ class Glmt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sairus2k/glmt/releases/download/v0.1.17/glmt_0.1.17_linux_amd64.tar.gz"
-      sha256 "86a542f2f0ae38f9a9fcb0d6e9d5737bdc313aac1535cab657558fd670e2e674"
+      url "https://github.com/sairus2k/glmt/releases/download/v0.1.18/glmt_0.1.18_linux_amd64.tar.gz"
+      sha256 "23c73880eeae1afc033b00f72bad6e4b7a1b39834880d3521b2d57d3e4570be2"
       define_method(:install) do
         bin.install "glmt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sairus2k/glmt/releases/download/v0.1.17/glmt_0.1.17_linux_arm64.tar.gz"
-      sha256 "132d8de01b7f1cd0b3503e33522bffd0b0057236691903232ff025c8fefe28dd"
+      url "https://github.com/sairus2k/glmt/releases/download/v0.1.18/glmt_0.1.18_linux_arm64.tar.gz"
+      sha256 "a1f073fcd5f4d22125a7798115fda3450350e71c1c3d6f3487914ec713f1c681"
       define_method(:install) do
         bin.install "glmt"
       end
